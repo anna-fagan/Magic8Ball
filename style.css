@@ -1,0 +1,22 @@
+body{
+    background-color: #84a98c;
+    font-family:'IBM Plex Serif';
+}
+
+.block{
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    background-color: #354f52;
+    color: #cad2c5;
+    padding:30px;
+    margin:30px;
+    align-items: center;
+}
+
+.text-block{
+    width:500px;
+    height:auto;
+    margin-left: auto;
+    margin-right: auto;
+}
